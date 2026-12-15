@@ -1,4 +1,4 @@
-<h1 align="center">백엔드 신입 개발자</h1>
+<h1 align="center">신입 개발자</h1>
 
 <p align="center">
   Java · Spring Boot · Python(FastAPI) · MariaDB<br>
