@@ -1,19 +1,19 @@
-<h1 align="center">사용자의 관점까지 생각하며 만드는 신입 개발자입니다</h1>
+<h1 align="center">백엔드 신입 개발자</h1>
 
 <p align="center">
-  평소에 잘 될 때만이 아니라, 서버가 멈췄을 때나 요청이 겹쳤을 때 사용자가 겪는 일까지 생각하며 만듭니다.<br>
-  그리고 실제로 그렇게 동작하는지 직접 확인합니다.
+  Java · Spring Boot · Python(FastAPI) · MariaDB<br>
+  잘 될 때만이 아니라 서버가 멈췄을 때 사용자가 겪는 일까지 생각하고, 실제로 그렇게 동작하는지 직접 확인합니다.
 </p>
 
 ## 프로젝트
 
-| 저장소 | 소개 | 형태 |
-|---|---|---|
-| [project3](https://github.com/isnull0x00/project3) | 버스 불편 신고를 접수하고 급한 것부터 처리하는 울산 버스 신고 시스템 | 팀 3인, 3차 |
-| [project2](https://github.com/isnull0x00/project2) | 기온·인구와 가스 공급량의 관계를 분석해 보여 주는 수요 예측 대시보드 | 팀 3인, 2차 |
-| [project1](https://github.com/isnull0x00/project1) | 냉·난방 AS를 날짜와 시간대로 예약하는 실시간 예약 서비스 | 팀 3인, 1차 |
+그린AI캠퍼스에서 3인 팀으로 진행한 프로젝트입니다. 팀 원본을 포크한 저장소이고, 제 담당 부분과 커밋 링크는 각 README 맨 위에 있습니다.
 
-팀 프로젝트 원본을 포크한 저장소입니다. 제가 구현한 부분과 커밋 링크는 각 README 맨 위에 있습니다.
+| 차수 | 주제 | 담당 |
+|---|---|---|
+| 3차 | [울산 버스 불편 신고 접수·처리 시스템](https://github.com/isnull0x00/project3) | 노선별 이용자 수 예측 서버(FastAPI), 관리자 지도 연동 |
+| 2차 | [가스 공급량 수요 예측 대시보드](https://github.com/isnull0x00/project2) | 전국 통계 페이지 |
+| 1차 | [냉·난방 AS 실시간 예약](https://github.com/isnull0x00/project1) | 예약 DB 설계, 동시 예약 방지, 예약 화면 |
 
 ## 기술 스택
 
